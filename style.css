@@ -1,0 +1,406 @@
+:root {
+  --base-colorOne: #fafafa;
+  --base-colorTwo: #dfdede;
+  --base-colorThree: #b6b6b6;
+  --base-colorFour: #777c80;
+  --base-colorFive: #3d3e3e;
+  --base-colorSix: #111111;
+
+  --signature-colorOne: #213b4c;
+  --signature-colorTwo: #647c85;
+  --signature-colorThree: #e2edf1;
+  --signature-colorFour: #c3b5d0;
+  --signature-colorFive: #193531;
+  --signature-colorSix: #a5b9a9;
+  --signature-colorSeven: #c6d1cd;
+  --signature-colorEight: #e4e5e9;
+  --signature-colorNine: #d4b786;
+  --signature-colorTen: #352413;
+
+  --space-sm: 12px;
+  --space-ss: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 56px;
+  --space-xxl: 120px;
+
+  --radius: 20px;
+
+  /* font weight */
+  --font-weight-extralight: 200;
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+
+  /* Size */
+  --font-size-logo: 64px;
+  --font-size-h1: 48px;
+  --font-size-h2: 24px;
+  --font-size-button: 24px;
+  --font-size-nav: 16px;
+  --font-size-label: 16px;
+  --font-size-body: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/*======================== 
+Phone view
+==========================*/
+body {
+  background-color: var(--base-colorOne);
+  margin: 0;
+}
+
+/*----------------------
+hero
+------------------------*/
+
+.hero {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.heroImage {
+  grid-area: 1 / 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+}
+
+.heroTitles {
+  grid-area: 1 / 1;
+  z-index: 1;
+
+  width: 75%;
+  text-align: center;
+  color: var(--base-colorOne);
+  background-color: rgb(0 0 0 / 40%);
+  padding: 8px;
+  border: 15px solid transparent;
+  border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
+  border-image-slice: 18%;
+  border-image-width: 15px;
+}
+
+.heroTitles h1 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.heroTitles h2 {
+  font-size: 12px;
+  margin: 0;
+}
+
+/*----------------------
+backgroundLore
+------------------------*/
+
+.backgroundLore {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  padding: 32px 16px;
+}
+
+.backgroundLoreImage {
+  display: none;
+}
+
+.backgroundLoreText {
+  width: 100%;
+  max-width: 600px;
+  padding: 24px;
+
+  background-color: var(--signature-colorNine);
+  color: var(--signature-colorTen);
+
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.backgroundLoreFrames {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.backgroundLore.background {
+  background-image: url(/img/alayna-lemmer-danner-selesnya.jpg);
+  /*z-index: 2;*/
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.frame {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 20px solid transparent;
+  border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
+  border-image-slice: 18%;
+  border-image-width: 20px;
+}
+
+/*----------------------
+instructions
+------------------------*/
+
+.instructions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  padding: 32px 16px;
+}
+
+.instructions.background {
+  background-image: url("/img/piotr-dura-mountain.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.instructionsImage {
+  display: none;
+}
+
+.instructionsText {
+  width: 100%;
+  max-width: 600px;
+  padding: 24px;
+  background-color: #d4b786;
+  color: #352413;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.instructionsFrames {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+/*.titles {
+  background-image: url(/img/feature209_4erydtfghmjiodfghrg.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: var(--space-xxl);
+  max-width: 1000px;
+  max-height: 400px;
+  color: var(--base-colorOne);
+  text-align: center;
+}*/
+
+/*======================== 
+Tablet view 
+==========================*/
+@media (min-width: 768px) {
+}
+
+/*======================== 
+Desktop view 
+==========================*/
+@media (min-width: 1024px) {
+  /*----------------------
+    hero
+    ------------------------*/
+  .hero {
+    display: grid;
+    place-items: center;
+    width: 100%;
+  }
+
+  .heroImage {
+    display: block;
+    /* place img and heroTitles in same box */
+    grid-area: 1 / 1;
+    width: 100%;
+  }
+
+  .heroTitles {
+    grid-area: 1 / 1;
+    /* place heroTitles on top of the img */
+    z-index: 1;
+    text-align: center;
+    color: var(--base-colorOne);
+    padding: 30px 40px;
+    max-width: 620px;
+    min-height: 180px;
+    background-color: rgb(0, 0, 0, 0.5);
+    border-radius: 25%;
+    border: 30px solid transparent;
+    border-image: url(/img/StockCake-Medieval_Stone_Frame-3347886-standard.png);
+    border-image-slice: 18%;
+    border-image-width: 30px;
+    width: 65%;
+  }
+
+  .heroTitles h1 {
+    font-size: 32px;
+    margin-bottom: 16px;
+  }
+
+  .heroTitles h2 {
+    font-size: 24px;
+  }
+
+  /*----------------------
+    backgroundLore
+    ------------------------*/
+
+  .backgroundLore {
+    /*display: grid;
+    place-items: center;
+    width: 50%;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: var(--space-lg);*/
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+
+    /* Make the entire section fill the page */
+    width: 100%;
+    max-width: none;
+    padding: 32px;
+  }
+
+  .backgroundLoreImage {
+    display: block;
+    /* place img and heroTitles in same box */
+    /*grid-area: 1 / 1;*/
+    grid-column: 1;
+    grid-row: 1;
+    height: auto;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Scroll and text occupy the same grid cell */
+  .backgroundLoreImage,
+  .backgroundLoreText {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .backgroundLoreText {
+    /*grid-area: 1 / 1;
+    z-index: 1;
+    text-align: center;
+    color: var(--base-colorOne);
+    padding: var(--space-xl);
+    max-width: 70%;*/
+    grid-column: 1;
+    grid-row: 1;
+    z-index: 1;
+    font-size: 14px;
+    line-height: 1.3;
+    width: 58%;
+    justify-self: center;
+    padding: 0;
+    text-align: center;
+    color: white;
+    max-width: none;
+    background-color: transparent;
+  }
+
+  .backgroundLoreFrames {
+    /*display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-column: 2;
+    grid-row: 1;
+    gap: var(--space-md);*/
+    /*grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    min-width: 0;*/
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .frame {
+    border-width: 35px;
+    border-image-width: 35px;
+  }
+
+  /*----------------------
+instructions
+------------------------*/
+
+  .instructions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+    width: 100%;
+    max-width: none;
+    padding: 32px;
+  }
+
+  .instructions.background {
+    background-image: url("/img/piotr-dura-mountain.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+
+  .instructionsImage {
+    display: block;
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    height: auto;
+    min-width: 0;
+  }
+
+  .instructionsImage,
+  .instructionsText {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .instructionsText {
+    grid-column: 1;
+    grid-row: 1;
+    z-index: 1;
+    width: 58%;
+    justify-self: center;
+    padding: 0;
+    text-align: center;
+    color: var(--base-colorOne);
+    max-width: none;
+    background-color: transparent;
+  }
+
+  .instructionsFrames {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+}

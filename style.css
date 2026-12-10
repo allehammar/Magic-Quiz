@@ -1,4 +1,5 @@
 :root {
+  /* colors */
   --base-colorOne: #fafafa;
   --base-colorTwo: #dfdede;
   --base-colorThree: #b6b6b6;
@@ -17,28 +18,30 @@
   --signature-colorNine: #d4b786;
   --signature-colorTen: #352413;
 
-  --space-sm: 12px;
-  --space-ss: 16px;
-  --space-md: 24px;
-  --space-lg: 32px;
-  --space-xl: 56px;
-  --space-xxl: 120px;
+  /* spaces */
+  --space-sm-12: 12px;
+  --space-ss-16: 16px;
+  --space-md-24: 24px;
+  --space-lg-32: 32px;
+  --space-xl-56: 56px;
+  --space-xxl-120: 120px;
 
-  --radius: 20px;
+  --radius-20: 20px;
 
   /* font weight */
-  --font-weight-extralight: 200;
-  --font-weight-light: 300;
-  --font-weight-regular: 400;
+  --font-weight-extralight-200: 200;
+  --font-weight-light-300: 300;
+  --font-weight-regular-400: 400;
 
   /* Size */
-  --font-size-logo: 64px;
-  --font-size-h1: 48px;
-  --font-size-h2: 24px;
-  --font-size-button: 24px;
-  --font-size-nav: 16px;
-  --font-size-label: 16px;
-  --font-size-body: 16px;
+  --font-size-logo-64: 64px;
+  --font-size-h1-48: 48px;
+  --font-size-h2-24: 24px;
+  --font-size-button-24: 24px;
+  --font-size-nav-16: 16px;
+  --font-size-label-16: 16px;
+  --font-size-body-16: 16px;
+  --font-size-footer-16: 16px;
 }
 
 * {
@@ -59,7 +62,8 @@ hero
 
 .hero {
   display: grid;
-  place-items: center;
+  justify-items: center;
+  align-items: center;
   width: 100%;
   margin: 0 auto;
 }
@@ -75,7 +79,6 @@ hero
 .heroTitles {
   grid-area: 1 / 1;
   z-index: 1;
-
   width: 75%;
   text-align: center;
   color: var(--base-colorOne);
@@ -84,7 +87,7 @@ hero
   border: 15px solid transparent;
   border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
   border-image-slice: 18%;
-  border-image-width: 15px;
+  border-image-width: 25px;
 }
 
 .heroTitles h1 {
@@ -149,7 +152,7 @@ backgroundLore
   object-fit: cover;
   border: 20px solid transparent;
   border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
-  border-image-slice: 18%;
+  border-image-slice: 15%;
   border-image-width: 20px;
 }
 
@@ -194,6 +197,170 @@ instructions
   align-items: center;
   gap: 24px;
   width: 100%;
+}
+
+/*----------------------
+Card reveal
+------------------------*/
+
+.card {
+  display: block;
+  max-width: 400px;
+  max-height: 500px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border: 20px solid transparent;
+  border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
+  border-image-slice: 16%;
+  border-image-width: 21px;
+  background-color: var(--base-colorSix);
+}
+
+.border {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  padding-top: var(--space-sm-12);
+  margin: 0 auto;
+}
+
+.partlyHideCard {
+  position: absolute;
+  z-index: 1;
+  top: 5%;
+  right: 5%;
+  width: 35%;
+  height: 12%;
+  background-color: var(--base-colorSix);
+  background-image: url(/img/51B05A00-1C53-4316-86E4-A35AADB341E3.png);
+  background-size: cover;
+}
+
+.partlyHideCard.reveal {
+  display: none;
+}
+
+.stage {
+  margin-bottom: 0;
+}
+
+.stage img {
+  min-height: 500px;
+}
+
+.stage.background {
+  background-image: url("/img/274_1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.stage h3 {
+  color: var(--base-colorOne);
+  padding: var(--space-ss-16);
+  display: flex;
+  width: 370px;
+  border: 20px solid transparent;
+  border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
+  border-image-slice: 15%;
+  border-image-width: 25px;
+  margin: 0 auto;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+/*.answer {
+  min-height: 1.5em;
+  font-size: 32px;
+  font-weight: 800;
+  text-transform: capitalize;
+  width: 10px;
+  height: 10px;
+}*/
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+button {
+  padding: 8px 18px;
+  background-color: rgb(0 0 0 / 40%);
+  color: var(--base-colorOne);
+  font-size: var(--font-size-button-24);
+  cursor: pointer;
+  border: 15px solid transparent;
+  border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
+  border-image-slice: 16%;
+  border-image-width: 15px;
+}
+
+#setSelection {
+  display: flex;
+  border: 15px solid transparent;
+  border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
+  border-image-slice: 16%;
+  border-image-width: 15px;
+  cursor: pointer;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: 10px auto 0;
+  padding: var(--space-xl-56);
+}
+
+/*----------------------
+Footer
+------------------------*/
+
+#kennyPlaying {
+  bottom: 15%;
+  left: 0;
+  position: relative;
+  animation: linear infinite;
+  animation-name: run;
+  animation-duration: 20s;
+  padding: 0;
+  margin: 0 auto;
+}
+@keyframes run {
+  0% {
+    left: 0;
+  }
+
+  100% {
+    left: calc(100% - 50px);
+  }
+}
+
+footer {
+  background-image: url(/img/Bolas_vs_Gatewatch.webp);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 0;
+  margin: 0 auto;
+  margin-top: 0;
+}
+
+.lorePlusApiInfo {
+  display: flex;
+  flex-direction: column;
+  color: var(--base-colorOne);
+  font-size: var(--font-size-footer-16);
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 500px;
+  max-height: 250px;
+  border: 15px solid transparent;
+  border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
+  border-image-slice: 16%;
+  border-image-width: 15px;
+  background-color: rgb(0 0 0 / 40%);
 }
 
 /*.titles {
@@ -400,5 +567,10 @@ instructions
     flex-direction: column;
     align-items: center;
     gap: 24px;
+  }
+
+  .lorePlusApiInfo {
+    /*max-width: 600px;
+    max-height: 250px;*/
   }
 }

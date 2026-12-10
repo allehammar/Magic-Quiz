@@ -1,0 +1,16 @@
+/*revealButton.addEventListener("click", () => {
+  image.alt = currentName;
+  answer.textContent = `Behold ${currentName}`;
+});*/
+
+
+const revealButton = document.querySelector(".revealButton");
+
+ide att ha en rull lista där användare kan välja set, därefter en annan knapp där användare klickar och får ett random kort från det set:et. 
+
+/*let url = await fetch("https://api.scryfall.com/cards/random");*/
+
+const answer = document.querySelector(".answer");
+
+  //clears the previous answer.
+  answer.textContent = "";

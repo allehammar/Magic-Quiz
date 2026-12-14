@@ -52,8 +52,23 @@
 Phone view
 ==========================*/
 body {
-  background-color: var(--base-colorOne);
   margin: 0;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm-12);
+  min-height: var(--space-xl-56);
+  background-image: url(/img/1ow4r6ecogxa1.jpg);
+  opacity: 70%;
+}
+
+a {
+  color: var(--base-colorOne);
 }
 
 /*----------------------
@@ -91,12 +106,12 @@ hero
 }
 
 .heroTitles h1 {
-  font-size: 16px;
+  font-size: 24px;
   margin: 0 0 8px;
 }
 
 .heroTitles h2 {
-  font-size: 12px;
+  font-size: 18px;
   margin: 0;
 }
 
@@ -120,11 +135,11 @@ backgroundLore
 .backgroundLoreText {
   width: 100%;
   max-width: 600px;
-  padding: 24px;
+  padding: var(--space-md-24);
   background-color: var(--signature-colorNine);
   color: var(--signature-colorTen);
   text-align: left;
-  font-size: 16px;
+  font-size: var(--font-size-body-16);
   line-height: 1.5;
 }
 
@@ -132,13 +147,12 @@ backgroundLore
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 24px;
+  gap: var(--space-md-24);
   width: 100%;
 }
 
 .backgroundLore.background {
   background-image: url(/img/alayna-lemmer-danner-selesnya.jpg);
-  /*z-index: 2;*/
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -183,11 +197,11 @@ instructions
 .instructionsText {
   width: 100%;
   max-width: 600px;
-  padding: 24px;
+  padding: var(--space-md-24);
   background-color: #d4b786;
   color: #352413;
   text-align: left;
-  font-size: 16px;
+  font-size: var(--font-size-body-16);
   line-height: 1.5;
 }
 
@@ -195,7 +209,7 @@ instructions
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 24px;
+  gap: var(--space-md-24);
   width: 100%;
 }
 
@@ -270,19 +284,10 @@ Card reveal
   align-items: center;
 }
 
-/*.answer {
-  min-height: 1.5em;
-  font-size: 32px;
-  font-weight: 800;
-  text-transform: capitalize;
-  width: 10px;
-  height: 10px;
-}*/
-
 .buttons {
   display: flex;
   justify-content: center;
-  gap: 16px;
+  gap: var(--space-ss-16);
 }
 
 button {
@@ -336,11 +341,10 @@ Footer
 }
 
 footer {
-  background-image: url(/img/Bolas_vs_Gatewatch.webp);
+  background-image: url(/img/Bolas_vs_Gatewatch_2026-12-10_11_11_39.023724.webp);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  padding: 0;
   margin: 0 auto;
   margin-top: 0;
 }
@@ -361,18 +365,30 @@ footer {
   border-image-slice: 16%;
   border-image-width: 15px;
   background-color: rgb(0 0 0 / 40%);
+  padding: var(--space-sm-12);
 }
 
-/*.titles {
-  background-image: url(/img/feature209_4erydtfghmjiodfghrg.jpg);
-  background-size: cover;
-  background-repeat: no-repeat;
-  padding: var(--space-xxl);
-  max-width: 1000px;
-  max-height: 400px;
+/*----------------------
+About page, Contact page
+------------------------*/
+
+.aboutContext,
+.contactContext {
+  background-image: url(/img/1ow4r6ecogxa1.jpg);
+}
+
+.aboutContext p,
+.contactContext p {
   color: var(--base-colorOne);
-  text-align: center;
-}*/
+  border: 15px solid transparent;
+  border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
+  border-image-slice: 16%;
+  border-image-width: 15px;
+  background-color: rgb(0 0 0 / 40%);
+  margin-left: var(--space-sm-12);
+  max-width: 450px;
+  padding: var(--space-sm-12);
+}
 
 /*======================== 
 Tablet view 
@@ -420,7 +436,7 @@ Desktop view
 
   .heroTitles h1 {
     font-size: 32px;
-    margin-bottom: 16px;
+    margin-bottom: var(--space-ss-16);
   }
 
   .heroTitles h2 {
@@ -432,27 +448,20 @@ Desktop view
     ------------------------*/
 
   .backgroundLore {
-    /*display: grid;
-    place-items: center;
-    width: 50%;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: var(--space-lg);*/
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
-    gap: 32px;
+    gap: var(--space-lg-32);
 
     /* Make the entire section fill the page */
     width: 100%;
     max-width: none;
-    padding: 32px;
+    padding: var(--space-lg-32);
   }
 
   .backgroundLoreImage {
     display: block;
     /* place img and heroTitles in same box */
-    /*grid-area: 1 / 1;*/
     grid-column: 1;
     grid-row: 1;
     height: auto;
@@ -468,12 +477,6 @@ Desktop view
   }
 
   .backgroundLoreText {
-    /*grid-area: 1 / 1;
-    z-index: 1;
-    text-align: center;
-    color: var(--base-colorOne);
-    padding: var(--space-xl);
-    max-width: 70%;*/
     grid-column: 1;
     grid-row: 1;
     z-index: 1;
@@ -483,25 +486,12 @@ Desktop view
     justify-self: center;
     padding: 0;
     text-align: center;
-    color: white;
+    color: var(--base-colorOne);
     max-width: none;
     background-color: transparent;
   }
 
   .backgroundLoreFrames {
-    /*display: flex;
-    flex-direction: column;
-    align-items: center;
-    grid-column: 2;
-    grid-row: 1;
-    gap: var(--space-md);*/
-    /*grid-column: 2;
-    grid-row: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 24px;
-    min-width: 0;*/
     grid-column: 2;
     grid-row: 1;
   }
@@ -519,10 +509,10 @@ instructions
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
-    gap: 32px;
+    gap: var(--space-lg-32);
     width: 100%;
     max-width: none;
-    padding: 32px;
+    padding: var(--space-lg-32);
   }
 
   .instructions.background {
@@ -566,11 +556,6 @@ instructions
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 24px;
-  }
-
-  .lorePlusApiInfo {
-    /*max-width: 600px;
-    max-height: 250px;*/
+    gap: var(--space-md-24);
   }
 }

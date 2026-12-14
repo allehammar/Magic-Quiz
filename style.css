@@ -1,22 +1,10 @@
 :root {
   /* colors */
   --base-colorOne: #fafafa;
-  --base-colorTwo: #dfdede;
-  --base-colorThree: #b6b6b6;
-  --base-colorFour: #777c80;
-  --base-colorFive: #3d3e3e;
-  --base-colorSix: #111111;
+  --base-colorTwo: #111111;
 
-  --signature-colorOne: #213b4c;
-  --signature-colorTwo: #647c85;
-  --signature-colorThree: #e2edf1;
-  --signature-colorFour: #c3b5d0;
-  --signature-colorFive: #193531;
-  --signature-colorSix: #a5b9a9;
-  --signature-colorSeven: #c6d1cd;
-  --signature-colorEight: #e4e5e9;
-  --signature-colorNine: #d4b786;
-  --signature-colorTen: #352413;
+  --signature-colorOne: #d4b786;
+  --signature-colorTwo: #352413;
 
   /* spaces */
   --space-sm-12: 12px;
@@ -24,22 +12,9 @@
   --space-md-24: 24px;
   --space-lg-32: 32px;
   --space-xl-56: 56px;
-  --space-xxl-120: 120px;
-
-  --radius-20: 20px;
-
-  /* font weight */
-  --font-weight-extralight-200: 200;
-  --font-weight-light-300: 300;
-  --font-weight-regular-400: 400;
 
   /* Size */
-  --font-size-logo-64: 64px;
-  --font-size-h1-48: 48px;
-  --font-size-h2-24: 24px;
   --font-size-button-24: 24px;
-  --font-size-nav-16: 16px;
-  --font-size-label-16: 16px;
   --font-size-body-16: 16px;
   --font-size-footer-16: 16px;
 }
@@ -136,8 +111,8 @@ backgroundLore
   width: 100%;
   max-width: 600px;
   padding: var(--space-md-24);
-  background-color: var(--signature-colorNine);
-  color: var(--signature-colorTen);
+  background-color: var(--signature-colorOne);
+  color: var(--signature-colorTwo);
   text-align: left;
   font-size: var(--font-size-body-16);
   line-height: 1.5;
@@ -227,7 +202,7 @@ Card reveal
   border-image-source: url("/img/StockCake-Medieval_Stone_Frame-3347886-standard.png");
   border-image-slice: 16%;
   border-image-width: 21px;
-  background-color: var(--base-colorSix);
+  background-color: var(--base-colorTwo);
 }
 
 .border {
@@ -235,6 +210,7 @@ Card reveal
   width: fit-content;
   max-width: 100%;
   padding-top: var(--space-sm-12);
+  padding-bottom: var(--space-sm-12);
   margin: 0 auto;
 }
 
@@ -245,7 +221,7 @@ Card reveal
   right: 5%;
   width: 35%;
   height: 12%;
-  background-color: var(--base-colorSix);
+  background-color: var(--base-colorTwo);
   background-image: url(/img/51B05A00-1C53-4316-86E4-A35AADB341E3.png);
   background-size: cover;
 }
@@ -452,8 +428,6 @@ Desktop view
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
     gap: var(--space-lg-32);
-
-    /* Make the entire section fill the page */
     width: 100%;
     max-width: none;
     padding: var(--space-lg-32);
@@ -469,7 +443,6 @@ Desktop view
     min-width: 0;
   }
 
-  /* Scroll and text occupy the same grid cell */
   .backgroundLoreImage,
   .backgroundLoreText {
     grid-column: 1;

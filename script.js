@@ -29,8 +29,9 @@ async function getCard() {
     //constant variable where await waits for the response and fetch requests the data from Scryfall using the url.
     const response = await fetch(url);
 
+    //if the response is not ok, throw error in the console and the code moves to catch.
     if (!response.ok) {
-      throw new Error("Could not fetch resource");
+      throw new Error("Could not fetch resource/card");
     }
 
     //constant variable where I receive json data from Scryfall and the response.json converts it to a javascript object.
@@ -47,8 +48,14 @@ async function getCard() {
 
     //when getting a new card remove the css class reveal.
     partlyHideCard.classList.remove("reveal");
+
+    //catch the error without breaking the site.
   } catch (error) {
+    //error is shown in the console.
     console.error(error);
+
+    //alert pop-up in order to show the user that the card could not be fetched when the page is first loaded.
+    alert("Could not fetch resource/card");
   }
 }
 
@@ -68,7 +75,7 @@ async function dropDownMenuSet() {
     //constant variable that create a different <option> for every set.
     const option = document.createElement("option");
 
-    //the value is the set code (for example set.fra)
+    //the value is the set code (for example set.fra).
     option.value = set.code;
 
     //give the dropdown menu/option the set names.
